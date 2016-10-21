@@ -1,3 +1,4 @@
 Welcome to the videoPlusCKEditorPlugin wiki!
 
-[Installation](Install)
+* [Installation](Install)
+* [Demo](Demo)
